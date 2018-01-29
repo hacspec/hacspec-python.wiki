@@ -4,3 +4,5 @@
 
 ## Python
 * https://www.python.org/dev/peps/pep-0526/
+* https://www.python.org/dev/peps/pep-0484/
+* http://mypy-lang.org/
