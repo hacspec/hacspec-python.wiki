@@ -1,5 +1,25 @@
 Welcome to the hacspec wiki!
 
-Etherpad for drafting: https://public.etherpad-mozilla.org/p/hacspec (permanent version at [python design considerations](https://github.com/HACS-workshop/hacspec/wiki/Python-design-considerations))
+# Specs state
+There's a list of hacspecs implemented to test the library and compiler implementations.
+The following table gives an overview of the specs and their compilation targets.
 
-﻿﻿![](https://franziskuskiefer.de/data/hacspec.jpg)
+| Algorithm     | Valid (py) | Valid | F* compilation  | F* type checked | 
+| ------------- |:----------:|:-----:|:----:|:----:|
+| Poly1305      | ✓          | ?    | ✓   | ✓   |
+| ChaCha20      | ✓          | ?    | ✓   | ✓   |
+| AEAD ChaCha20Poly1305 | ✓  | ?    | ❌  | ❌  |
+| AES           | ✓          | ?    | ✓   | ❌  |
+| GF128         | ✓          | ?    | ✓   | ❌  |
+| AEAD AES-GCM 128      | ✓  | ?    | ❌  | ❌  |
+| Sha2          | ✓          | ?    | ❌  | ❌  |
+| Sha3          | ✓          | ?    | ❌  | ❌  |
+| Curve25519    | ✓          | ?    | ✓   | ❌  |
+| Cuve448       | ✓          | ?    | ✓   | ❌  |
+| ED25519       | ✓          | ?    | ✓   | ❌  |
+| P256          | ✓          | ?    | ❌  | ❌  |
+| RSA PSS       | ✓          | ?    | ❌  | ❌  |
+| Blake2        | ✓          | ?    | ❌  | ❌  |
+| WOTS          | ✓          | ?    | ❌  | ❌  |
+| Frodo         | ❌         | ?    | ❌  | ❌  |
+| Argon2i       | ❌         | ?    | ❌  | ❌  |
