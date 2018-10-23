@@ -10,7 +10,7 @@ The following table gives an overview of the specs and their compilation targets
 | ChaCha20      | ✓          | ?    | ✓   | ✓   |
 | AEAD ChaCha20Poly1305 | ✓  | ?    | ❌  | ❌  |
 | AES           | ✓          | ?    | ✓   | ❌  |
-| GF128         | ✓          | ?    | ✓   | ❌  |
+| GF128         | ✓          | ?    | ✓   | ✓  |
 | AEAD AES-GCM 128      | ✓  | ?    | ❌  | ❌  |
 | Sha2          | ✓          | ?    | ❌  | ❌  |
 | Sha3          | ✓          | ?    | ❌  | ❌  |
