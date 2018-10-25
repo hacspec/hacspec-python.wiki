@@ -6,7 +6,7 @@ The following table gives an overview of the specs and their compilation targets
 
 | Algorithm     | Valid (py) | Valid | F* compilation  | F* type checked | 
 | ------------- |:----------:|:-----:|:----:|:----:|
-| [Poly1305](../Poly1305-RFC-to-hacpsec) | ✓          | ?    | ✓   | ✓   |
+| [Poly1305](Poly1305-RFC-to-hacpsec) | ✓          | ?    | ✓   | ✓   |
 | ChaCha20      | ✓          | ?    | ✓   | ✓   |
 | AEAD ChaCha20Poly1305 | ✓  | ?    | ❌  | ❌  |
 | AES           | ✓          | ?    | ✓   | ❌  |
