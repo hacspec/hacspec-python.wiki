@@ -1,5 +1,9 @@
 Welcome to the hacspec wiki!
 
+# hacspec architecture
+
+![hacspec architecture](https://franziskuskiefer.de/data/hacs-architecture.png)
+
 # Specs state
 There's a list of hacspecs implemented to test the library and compiler implementations.
 The following table gives an overview of the specs and their compilation targets.
