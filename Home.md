@@ -12,10 +12,10 @@ The following table gives an overview of the specs and their compilation targets
 | ------------- |:----------:|:-----:|:----:|:----:|
 | [Poly1305](Poly1305-RFC-to-hacpsec) | ✓          | ✓    | ✓   | ✓   |
 | ChaCha20      | ✓          | ✓    | ✓   | ✓   |
-| AEAD ChaCha20Poly1305 | ✓  | ❌    | ❌  | ❌  |
+| AEAD ChaCha20Poly1305 | ✓  | ✓    | ❌  | ❌  |
 | AES           | ✓          | ✓    | ✓   | ❌  |
 | GF128         | ✓          | ✓    | ✓   | ✓  |
-| AEAD AES-GCM 128      | ✓  | ❌    | ❌  | ❌  |
+| AEAD AES-GCM 128      | ✓  | ✓    | ❌  | ❌  |
 | Sha2          | ✓          | ❌    | ❌  | ❌  |
 | Sha3          | ✓          | ❌    | ❌  | ❌  |
 | Curve25519    | ✓          | ✓    | ✓   | ❌  |
