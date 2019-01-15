@@ -25,5 +25,6 @@ The following table gives an overview of the specs and their compilation targets
 | RSA PSS       | ✓          | ❌    | ❌  | ❌  |
 | Blake2        | ✓          | ❌    | ❌  | ❌  |
 | WOTS          | ✓          | ❌    | ❌  | ❌  |
+| XMSS (verify) | ✓          | ❌    | ❌  | ❌  |
 | Frodo         | ❌         | ❌    | ❌  | ❌  |
 | Argon2i       | ❌         | ❌    | ❌  | ❌  |
